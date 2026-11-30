@@ -1,6 +1,6 @@
 {
-    "versao": "1.5.7",
-    "changelog": "Mais seguro contra detecção: raids em sequência e venda de armas no farm agora por clique, espera quando o servidor recusa uma página, telinha mais discreta e \"Mostrar IP\" só no log (nada na página do jogo). Vigia de travamento mais preciso e a conta para para conferência se um ataque ficar incerto. Problemas? Mande o Logs/bot.log.",
-    "url_download": "https://github.com/ThaynoGomes/shadowbot2/releases/download/1.5.7/ShadowBotPro.exe",
-    "sha256": "a2805f2513230912790eeedf8620096a76447332e3bb66b7689099becfaade5b"
+    "versao":  "1.5.8",
+    "changelog":  "Retomada diária das subcontas, contagem de PvP preservada e confirmação do modo rápido em Bijus e História.",
+    "url_download":  "https://github.com/ThaynoGomes/shadowbot2/releases/download/1.5.8/ShadowBotPro.exe",
+    "sha256":  "8b86cbd05ede164890ab071357c1d81cd209e5cd9763d5d4c4f25860535c226f"
 }
