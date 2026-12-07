@@ -1,6 +1,6 @@
 {
-    "versao":  "1.5.9",
-    "changelog":  "Proteção na caçada: o bot não ataca adversários fortes demais nas buscas aleatória e por vila. Retomada de Bijus, modo round e catálogo de Dōjutsus.",
-    "url_download":  "https://github.com/ThaynoGomes/shadowbot2/releases/download/1.5.9/ShadowBotPro.exe",
-    "sha256":  "12a39e3344fa04e06b328f802b7f7bbf924d58f4663ab503447c6bbf22f6ba38"
+    "versao":  "1.5.11",
+    "changelog":  "Nova opção Após a meta: Invasor + Missões. Modo História escolhe os elementos contra cada inimigo. Farm com nomes mais claros e confirmação antes da venda.",
+    "url_download":  "https://github.com/ThaynoGomes/shadowbot2/releases/download/1.5.11/ShadowBotPro.exe",
+    "sha256":  "7df3e9f2ca971b9abd1c580cfdaaf1235db26577bd994b5cb43a0e3f55017a1c"
 }
