@@ -1,6 +1,6 @@
 {
-    "versao":  "1.5.11",
-    "changelog":  "Nova opção Após a meta: Invasor + Missões. Modo História escolhe os elementos contra cada inimigo. Farm com nomes mais claros e confirmação antes da venda.",
-    "url_download":  "https://github.com/ThaynoGomes/shadowbot2/releases/download/1.5.11/ShadowBotPro.exe",
-    "sha256":  "7df3e9f2ca971b9abd1c580cfdaaf1235db26577bd994b5cb43a0e3f55017a1c"
+    "versao":  "1.6.0",
+    "changelog":  "Interface nova, com temas de cores, modo compacto, sessão e meta do dia, recordes, imagem do resumo para compartilhar, perfis de configuração e Relatar problema na Ajuda.",
+    "url_download":  "https://github.com/ThaynoGomes/shadowbot2/releases/download/1.6.0/ShadowBotPro.exe",
+    "sha256":  "362e97415611b876542566b5e0ed791a94059ed075ebdf502c656e7fea77d8af"
 }
