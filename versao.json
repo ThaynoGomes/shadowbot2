@@ -1,6 +1,6 @@
 {
-    "versao":  "1.6.0",
-    "changelog":  "Interface nova, com temas de cores, modo compacto, sessão e meta do dia, recordes, imagem do resumo para compartilhar, perfis de configuração e Relatar problema na Ajuda.",
-    "url_download":  "https://github.com/ThaynoGomes/shadowbot2/releases/download/1.6.0/ShadowBotPro.exe",
-    "sha256":  "362e97415611b876542566b5e0ed791a94059ed075ebdf502c656e7fea77d8af"
+    "versao": "1.6.1",
+    "changelog": "Corrigido o erro de versão do Chrome que impedia o bot de abrir os navegadores. Não é preciso atualizar o Chrome.",
+    "url_download": "https://github.com/ThaynoGomes/shadowbot2/releases/download/1.6.1/ShadowBotPro.exe",
+    "sha256": "aa3debd556c7c4b67867e24ba4ee30a1c34ee92d672e846eef30982c41f1c1ba"
 }
