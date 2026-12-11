@@ -1,6 +1,6 @@
 {
-    "versao": "1.6.1",
-    "changelog": "Corrigido o erro de versão do Chrome que impedia o bot de abrir os navegadores. Não é preciso atualizar o Chrome.",
-    "url_download": "https://github.com/ThaynoGomes/shadowbot2/releases/download/1.6.1/ShadowBotPro.exe",
-    "sha256": "aa3debd556c7c4b67867e24ba4ee30a1c34ee92d672e846eef30982c41f1c1ba"
+    "versao": "1.6.2",
+    "changelog": "Temas do Mundo Naruto com transparência da interface, Kawarimi automático contra um nick (com modo guarda depois da meta), treino com o saldo, invasores derrotados no Resumo, metas do dia por conta e modo compacto novo.",
+    "url_download": "https://github.com/ThaynoGomes/shadowbot2/releases/download/1.6.2/ShadowBotPro.exe",
+    "sha256": "002aaaad3338ade620323fd4361297a4d9f65321a3d9ab8260da6dd3bdfe6275"
 }
