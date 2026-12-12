@@ -1,6 +1,6 @@
 {
-    "versao": "1.6.2",
-    "changelog": "Temas do Mundo Naruto com transparência da interface, Kawarimi automático contra um nick (com modo guarda depois da meta), treino com o saldo, invasores derrotados no Resumo, metas do dia por conta e modo compacto novo.",
-    "url_download": "https://github.com/ThaynoGomes/shadowbot2/releases/download/1.6.2/ShadowBotPro.exe",
-    "sha256": "002aaaad3338ade620323fd4361297a4d9f65321a3d9ab8260da6dd3bdfe6275"
+    "versao": "1.6.3",
+    "changelog": "Corrigido o erro de arquivo que fazia o bot parar de atacar quando a pasta temporária era limpa, volta automática para as Caçadas se a página mudar no meio da busca e manual da Ajuda atualizado.",
+    "url_download": "https://github.com/ThaynoGomes/shadowbot2/releases/download/1.6.3/ShadowBotPro.exe",
+    "sha256": "492e08678b2d69e448eb6082976546f6ce77e2f20b8cc138806d4a20090dfce0"
 }
