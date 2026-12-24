@@ -1,6 +1,6 @@
 {
-    "versao": "1.6.4",
-    "changelog": "Botão \"Juntar na Conta 1 (Trader)\" para levar o Kage Coin e as peças de armadura das subcontas para a Conta 1, quests das subcontas corrigidas (falso aviso da aba e simulação da luta até o fim), subcontas que treinam com o saldo, simulação da luta na busca aleatória e por vila, navegador que volta sozinho se fechar e leitura do Selo ativo.",
-    "url_download": "https://github.com/ThaynoGomes/shadowbot2/releases/download/1.6.4/ShadowBotPro.exe",
-    "sha256": "a347fa0b8e55be887f2e61516b8e4f5fe155951d1358a48829d2c9734c1ee62f"
+    "versao": "1.6.5",
+    "changelog": "Modo leve para PC fraco, menu mais enxuto, quests das subcontas mais seguras (desliga a automação antes de cancelar, simula antes, respeita a proteção), subconta pausada retomada, raids do dia que não seguram mais o PvP por horas, farm que respeita a proteção antes de vender, Modo História mais forte, planos revistos, cota de captchas por plano e aviso dos preços de 2027.",
+    "url_download": "https://github.com/ThaynoGomes/shadowbot2/releases/download/1.6.5/ShadowBotPro.exe",
+    "sha256": "6130d3d2bde9f32645748e08a85838851a91cfe3d6ae7ef8110c0e59dc49749e"
 }
