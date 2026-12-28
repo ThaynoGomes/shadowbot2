@@ -1,6 +1,6 @@
 {
-    "versao": "1.6.5",
-    "changelog": "Modo leve para PC fraco, menu mais enxuto, quests das subcontas mais seguras (desliga a automação antes de cancelar, simula antes, respeita a proteção), subconta pausada retomada, raids do dia que não seguram mais o PvP por horas, farm que respeita a proteção antes de vender, Modo História mais forte, planos revistos, cota de captchas por plano e aviso dos preços de 2027.",
-    "url_download": "https://github.com/ThaynoGomes/shadowbot2/releases/download/1.6.5/ShadowBotPro.exe",
-    "sha256": "6130d3d2bde9f32645748e08a85838851a91cfe3d6ae7ef8110c0e59dc49749e"
+    "versao": "1.6.6",
+    "changelog": "Corrigido o bot que parava de assumir as subcontas depois de o PC desligar com ele aberto, e os arquivos do bot (configurações, contas, memória das lutas e registros) agora são gravados direto no disco com cópia de segurança, restaurada sozinha ao abrir.",
+    "url_download": "https://github.com/ThaynoGomes/shadowbot2/releases/download/1.6.6/ShadowBotPro.exe",
+    "sha256": "6cf91894b223d1088bf3e1e73f28ebc4ffdffee4d5175ff095bbf311401c9cb1"
 }
